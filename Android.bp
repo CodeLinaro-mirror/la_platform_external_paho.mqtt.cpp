@@ -1,0 +1,15 @@
+cc_library_shared {
+    name: "paho-mqttpp3",
+    vendor: true,
+    srcs: ["src/*.cpp"],
+    export_include_dirs: ["include"],
+    local_include_dirs: ["include"],
+    shared_libs: [
+        "libcrypto",
+        "libssl",
+        "libpaho-mqtt3as-high-perf"
+    ],
+    cflags: [
+        "-fexceptions"
+    ]
+}
